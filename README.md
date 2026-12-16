@@ -18,3 +18,18 @@ View your app in AI Studio: https://ai.studio/apps/f8a4018f-1c9f-4a57-b6fe-f29da
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Sobre o projeto
+
+Portfólio pessoal de Rick, desenvolvedor Front-End de Recife, PE, construído com React, Vite e TypeScript.
+
+## Status
+Projeto em desenvolvimento.
+
+## Autor
+Rick — Recife, PE
+
+Instagram: https://www.instagram.com/rickzinxx.dev
+
+
+
